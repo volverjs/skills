@@ -84,7 +84,7 @@ You might hear people say "AGENTS.md outperforms skills". I think that's true â€
 
 ## Generate Your Own Skills
 
-Fork this project to create your own customized skill collection.
+Fork this project to create your own customized skill collection. The generator requires Node.js `^24.15.0 || >=26.0.0` and pnpm 12. Use Node.js 26 LTS for development (`nvm use`).
 
 1. Fork or clone this repository
 2. Install dependencies: `pnpm install`
