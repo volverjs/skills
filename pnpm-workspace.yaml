@@ -1,9 +1,10 @@
-shellEmulator: true
-
+minimumReleaseAgeExcludePrune: true
 trustPolicy: no-downgrade
-
+shellEmulator: true
 packages: []
 
-onlyBuiltDependencies:
-  - esbuild
-  - simple-git-hooks
+overrides:
+  katex@<0.18.2: ^0.18.2
+
+allowBuilds:
+  simple-git-hooks: true
